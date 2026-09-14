@@ -1,0 +1,5 @@
+https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.1.15.10_270090.dmg
+
+https://github.com/X1a0He/X1a0HeWeChatPlugin/releases/download/2.9.0/X1a0HeWeChatPlugin.dylib
+
+https://github.com/X1a0He/X1a0HeWeChatPlugin/releases/download/2.9.0/X1a0HeWeChatPlugin.pkg
